@@ -4,7 +4,7 @@
 
 [Use cases and integrated journeys](docs/ECOSYSTEM.md)
 
-A real programming language and a browser workspace for building, running, and understanding small programs. The engine has a hand-written lexer, Pratt parser, and tree-walking interpreter. Pebble source never becomes JavaScript: no `eval`, code generation, or parser framework
+A real programming language and a browser workspace for building, running, and understanding small programs. The engine has a hand-written lexer, Pratt parser, and tree-walking interpreter. Pebble source never becomes JavaScript: no `eval`, code generation, or parser framework.
 
 **[Open the studio](https://pebble-peach-kappa.vercel.app/)** · [Language grammar](docs/grammar.md) · [Version 2 changes](CHANGELOG.md)
 
